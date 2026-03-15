@@ -1,0 +1,15 @@
+{
+  "name": "node-js-cjs-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@lableb/javascript-sdk": "^2.0.13"
+  }
+}

@@ -1,0 +1,1 @@
+export type SearchFeedbackResponse = null;

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "moduleResolution": "node",
+    "target": "ES6",
+    "module": "esnext",
+    "sourceMap": true,
+    "declaration": true,
+    "strict": true,
+    "noImplicitAny": true,
+    "lib": [
+      "ES6",
+      "DOM"
+    ],
+    "resolveJsonModule": true
+  },
+  "exclude": [
+    "./examples",
+    "./src/**/*.test.ts"
+  ]
+}
